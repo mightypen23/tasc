@@ -61,11 +61,6 @@ Run the app module tests when they are available:
 - `receiver/` - Boot and alarm reminder handling
 - `app/src/main/res/` - App resources, icons, strings, and styles
 
-## Storage and Notifications
-
-Tasks are saved locally in the `tasc_local.db` SQLite database. Appearance and preference
-settings are stored with Android `SharedPreferences`.
-
 Task reminders use Android notifications and exact alarms. Notification and alarm permissions
 may need to be granted by the user; reminders are cancelled automatically when their task is
 updated or deleted.
